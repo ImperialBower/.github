@@ -53,8 +53,7 @@ Rust-first poker library ecosystem, from card primitives to GTO solvers and gRPC
 
 | Repository | Description |
 |------------|-------------|
-| [pktoy-kuhn](https://github.com/ImperialBower/pktoy-kuhn) | WebAssembly-powered interactive Kuhn toy poker game |
-| [pktoy-leduc](https://github.com/ImperialBower/pktoy-leduc) | WebAssembly-powered interactive Leduc toy poker game |
+| [pktoy](https://github.com/ImperialBower/pktoy) | WebAssembly-powered interactive Kuhn & Leduc toy poker games |
 
 ### Predecessors
 
